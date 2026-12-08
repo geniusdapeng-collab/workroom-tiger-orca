@@ -1,0 +1,10 @@
+scripts:
+  setup: |
+    python3.12 -m venv .orca-venv
+    .orca-venv/bin/python -m pip install -r requirements.txt
+    pnpm -C governance install --frozen-lockfile
+setupAgentStartupPolicy: wait-for-setup
+defaultTabs:
+  - title: Implementation
+  - title: Tiger verification
+    command: git status --short

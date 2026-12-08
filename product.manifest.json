@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "workloom.product/v1",
+  "productId": "workroom-tiger-orca",
+  "role": "industry",
+  "displayName": "老虎 ORCA",
+  "packageName": "workroom-tiger-orca",
+  "repository": "geniusdapeng-collab/workroom-tiger-orca",
+  "defaultBundle": "trading",
+  "demoWorkspaceSlug": "tiger-trading",
+  "demoMemberNo": "MEM-T001",
+  "release": {
+    "appId": "com.geniusdapeng.workroomtiger.orca",
+    "channel": "stable",
+    "artifactPrefix": "Workroom.Tiger.ORCA",
+    "workflow": ".github/workflows/build-desktop.yml",
+    "website": "apps/site"
+  },
+  "desktop": {
+    "portOffset": 620
+  },
+  "clients": {
+    "bPc": {
+      "enabled": true,
+      "entry": "apps/web"
+    },
+    "bMobile": {
+      "enabled": true,
+      "entry": "apps/webb"
+    },
+    "cMobile": {
+      "enabled": true,
+      "entry": "apps/webc"
+    }
+  }
+}
